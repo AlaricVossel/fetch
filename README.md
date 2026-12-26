@@ -363,3 +363,10 @@ For a deep dive with visuals and code, see the [full blog post](https://asdesai.
    fast-changing fields (uptime, memory, swap) update live every second.
 
 Single file C, no dependencies beyond libm.
+
+
+## 🐳 Docker
+Images are built automatically by GitHub Actions.
+Pin tag to avoid unexpected breaking updates.
+## 📄 License
+MIT
